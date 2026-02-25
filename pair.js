@@ -43,8 +43,8 @@ const config = {
     NEWSLETTER_MESSAGE_ID: '428',
     OTP_EXPIRY: 300000,
     version: '1.0.0',
-    OWNER_NUMBER: '94710556818',
-    BOT_FOOTER: '> ᴍᴀᴅᴇ ʙʏ Sithu',
+    OWNER_NUMBER: '94772861527',
+    BOT_FOOTER: '> ᴍᴀᴅᴇ ʙʏ Legend Killer',
     CHANNEL_LINK: 'https://whatsapp.com/channel/0029Vb6T8td5K3zQZbsKEU1R'
 };
 
@@ -4576,5 +4576,6 @@ async function loadNewsletterJIDsFromRaw() {
 
 
           
+
 
 
